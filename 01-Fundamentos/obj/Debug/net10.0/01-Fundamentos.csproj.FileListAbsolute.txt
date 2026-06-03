@@ -1,0 +1,15 @@
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/bin/Debug/net10.0/01-Fundamentos
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/bin/Debug/net10.0/01-Fundamentos.deps.json
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/bin/Debug/net10.0/01-Fundamentos.runtimeconfig.json
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/bin/Debug/net10.0/01-Fundamentos.dll
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/bin/Debug/net10.0/01-Fundamentos.pdb
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.AssemblyInfoInputs.cache
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.AssemblyInfo.cs
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.csproj.CoreCompileInputs.cache
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.sourcelink.json
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.dll
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/refint/01-Fundamentos.dll
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.pdb
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/01-Fundamentos.genruntimeconfig.cache
+/workspaces/csharp-Pruebas-fundamentos/01-Fundamentos/obj/Debug/net10.0/ref/01-Fundamentos.dll
